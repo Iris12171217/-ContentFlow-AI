@@ -1,184 +1,157 @@
-# AI全链路自媒体运营平台
+# ContentFlow AI
 
-一款专业的自媒体创作全流程管理平台，采用商务棕色UI设计，提供选题管理、素材生成、数据复盘、发布计划等核心功能。
+**A Professional All-in-One Content Creator Platform with Business Brown UI Design**
 
-## ✨ 功能特性
+A comprehensive media operations platform designed for modern content creators, featuring content planning calendar, topic management, AI-powered material generation, data analytics, and multi-platform account management.
 
-### 📊 数据总看板
-- 选题总数、已创作、待创作、播放量实时统计
-- 发布趋势ECharts可视化图表
-- 平台数据分布饼图
-- 近期爆款作品展示
-- 待创作选题快速入口
+## ✨ Key Features
 
-### 📅 日历计划表 【NEW】
-- 月视图日历，支持月份切换
-- 节日热点自动标记与提醒
-- 发布计划可视化管理
-- 周/月发布进度统计
-- 近7天发布频率柱状图
-- 快速添加发布计划功能
+### 📊 Dashboard Overview
+- Real-time statistics: total topics, completed works, pending tasks
+- Interactive ECharts visualizations for publishing trends
+- Platform distribution analytics
+- Hot works showcase and quick task entry
 
-### 💡 灵感选题库
-- 选题增删改查管理
-- 自定义标签分类
-- 创作状态流转管理
-- 关键词、标签、时间多维度检索
-- 全网热点检索功能
-- AI批量生成选题
-- 选题扩写、标题优化建议
+### 📅 Content Calendar 【NEW】
+- Monthly view calendar with month navigation
+- Holiday and trending topic auto-tagging
+- Visual content schedule management
+- Weekly/monthly publishing progress tracking
+- 7-day publishing frequency bar chart
+- Quick plan creation modal
 
-### 🎨 AI素材生成中心
-- 基于选题一键生成文案
-- 多平台内容风格适配（抖音/小红书/B站）
-- 配图风格选择与生成
-- 短视频脚本结构化生成
-- 素材库统一管理
+### 💡 Topic Hub
+- Full CRUD operations for content topics
+- Customizable tag categorization
+- Creation status workflow management
+- Multi-dimensional search (keyword, tag, date)
+- Hot topics discovery across platforms
+- AI-powered batch topic generation
+- Topic expansion and title optimization suggestions
 
-### 📈 AI数据复盘中心
-- 作品流量数据录入与管理
-- AI自动分析爆款共性
-- 账号短板识别与优化建议
-- 最佳发布时间智能推荐
-- 预留第三方API自动同步接口
+### 🎨 AI Material Studio
+- One-click copy generation based on selected topics
+- Multi-platform style adaptation (Douyin/Xiaohongshu/Bilibili)
+- Cover image style selection and generation
+- Structured short video script generation
+- Unified media library management
 
-### 🔗 多平台账号管理
-- 抖音/小红书/B站多账号绑定
-- API配置管理中心
-- 账号状态统一管理
+### 📈 Analytics Center
+- Work performance data entry and management
+- AI-powered automatic hot content pattern analysis
+- Account weakness identification and optimization suggestions
+- Intelligent best publishing time recommendations
+- Third-party API sync interface reserved
 
-## 🎨 设计特色
+### 🔗 Multi-Platform Accounts
+- Douyin/Xiaohongshu/Bilibili account binding
+- Centralized API configuration management
+- Unified account status dashboard
 
-### 商务棕色UI设计
-- **主色调**：深棕色系 (#5d5142)，稳重专业
-- **强调色**：琥珀金 (#c9a961)，品质感十足
-- **辅助色**：蓝/绿/琥珀/棕四色渐变统计卡片
-- **交互**：悬浮动效、平滑过渡、层次分明
+## 🎨 Design Philosophy
 
-### 响应式布局
-- 左侧固定导航栏 + 顶部导航 + 右侧内容区
-- 侧边栏可折叠设计
-- 适配PC端大屏幕
-- 卡片式信息架构，层级清晰
+### Business Brown UI Theme
+- **Primary Color**: Deep brown (#5d5142) - professional, trustworthy
+- **Accent Color**: Amber gold (#c9a961) - premium quality feel
+- **Support Colors**: Blue/Green/Amber/Brown gradient stats cards
+- **Interactions**: Hover animations, smooth transitions, clear visual hierarchy
 
-## 🛠 技术栈
+### Responsive Architecture
+- Fixed left sidebar + top navbar + content area layout
+- Collapsible sidebar design
+- Desktop-first responsive layout
+- Card-based information architecture with clear hierarchy
 
-### 前端
-- **框架**：Vue 3 (Composition API)
-- **构建工具**：Vite 5
-- **UI组件库**：Element Plus
-- **样式方案**：TailwindCSS 3
-- **图表库**：Apache ECharts 5
-- **路由**：Vue Router 4
-- **HTTP客户端**：Axios
-- **日期处理**：Day.js
+## 🛠 Tech Stack
 
-### 后端
-- **框架**：Express.js
-- **运行时**：Node.js
-- **数据存储**：内存Mock（可扩展SQLite/PostgreSQL）
-- **API风格**：RESTful
+### Frontend
+- **Framework**: Vue 3 (Composition API)
+- **Build Tool**: Vite 5
+- **UI Library**: Element Plus
+- **Styling**: TailwindCSS 3
+- **Charts**: Apache ECharts 5
+- **Router**: Vue Router 4
+- **HTTP Client**: Axios
+- **Date Utility**: Day.js
 
-## 📁 项目结构
+### Backend
+- **Framework**: Express.js
+- **Runtime**: Node.js
+- **Data Store**: In-memory Mock (Extensible to SQLite/PostgreSQL)
+- **API Style**: RESTful
+
+## 📁 Project Structure
 
 ```
-ai-media-platform/
-├── frontend/                    # 前端项目
+contentflow-ai/
+├── frontend/                    # Frontend Application
 │   ├── src/
-│   │   ├── views/              # 页面组件
-│   │   │   ├── Dashboard.vue   # 数据总看板
-│   │   │   ├── Calendar.vue    # 日历计划表（新增）
-│   │   │   ├── Topics.vue      # 灵感选题库
-│   │   │   ├── Materials.vue   # AI素材生成中心
-│   │   │   ├── Analytics.vue   # AI数据复盘中心
-│   │   │   └── Accounts.vue    # 多平台账号管理
-│   │   ├── Layout.vue          # 主布局组件
-│   │   ├── router/index.js     # 路由配置
-│   │   ├── api/index.js        # API请求封装
-│   │   └── style.css           # 全局样式
+│   │   ├── views/              # Page Components
+│   │   │   ├── Dashboard.vue   # Analytics Dashboard
+│   │   │   ├── Calendar.vue    # Content Calendar
+│   │   │   ├── Topics.vue      # Topic Hub
+│   │   │   ├── Materials.vue   # AI Material Studio
+│   │   │   ├── Analytics.vue   # Analytics Center
+│   │   │   └── Accounts.vue    # Multi-Platform Accounts
+│   │   ├── Layout.vue          # Main Layout
+│   │   ├── router/index.js     # Router Configuration
+│   │   ├── api/index.js        # API Wrapper
+│   │   └── style.css           # Global Styles
 │   ├── index.html
 │   ├── vite.config.js
 │   ├── tailwind.config.js
 │   └── package.json
 │
-└── backend/                     # 后端项目
+└── backend/                     # Backend Service
     ├── src/
-    │   ├── server.js           # 服务入口
-    │   └── routes/             # API路由
+    │   ├── server.js           # Entry Point
+    │   └── routes/             # API Routes
     └── package.json
 ```
 
-## 🚀 快速开始
+## 🚀 Quick Start
 
-### 环境要求
+### Prerequisites
 - Node.js >= 16.x
-- npm 或 yarn
+- npm or yarn
 
-### 前端启动
+### Frontend Setup
 ```bash
 cd frontend
 npm install
 npm run dev
-# 访问 http://localhost:3000
+# Visit http://localhost:3000
 ```
 
-### 后端启动
+### Backend Setup
 ```bash
 cd backend
 npm install
 npm start
-# API服务 http://localhost:8000
+# API Server http://localhost:8000
 ```
 
-### 生产构建
+### Production Build
 ```bash
 cd frontend
 npm run build
-# 产物输出到 dist/ 目录
+# Output to dist/ directory
 ```
 
-## 📊 模块预览
+## 🔧 Configuration
 
-### 日历计划表
-```
-┌─────────────────────────────────────────────────────────┐
-│  本周已发布 3/5   本月已发布 12/20   热点 4个   60%    │
-├─────────────────────────────────────────────────────────┤
-│  ◀ 2024年2月 ▶          [今天] [+ 添加计划]            │
-├─────────────────────────────────────────────────────────┤
-│  日   一   二   三   四   五   六                      │
-│ ┌──┐┌──┐┌──┐┌──┐┌──┐┌──┐┌──┐                         │
-│ │14││15││16││17││18││19││20│    🔥 近期热点节日        │
-│ │  ││  ││  ││  ││情││  ││  │    ┌──────────────┐       │
-│ └──┘└──┘└──┘└──┘└──┘└──┘└──┘    │ 情人节 8天后│       │
-│ ┌──┐┌──┐┌──┐┌──┐┌──┐┌──┐┌──┐    │ 元宵节 18天│       │
-│ │21││22││23││24││25││26││27│    │ 女神节 30天│       │
-│ │  ││AI││  ││植树││  ││  ││  │    │ ...          │       │
-│ └──┘└──┘└──┘└──┘└──┘└──┘└──┘    └──────────────┘       │
-│                                     2月18日计划           │
-│  ┌─────────────────────────────┐  ┌─────────────┐       │
-│  │ 今天      节日      有计划  │  │ 情人节特辑  │       │
-│  └─────────────────────────────┘  └─────────────┘       │
-│                                                           │
-│              📊 近7天发布频率                             │
-│              █ █ █   █ █   (柱状图)                       │
-└─────────────────────────────────────────────────────────┘
-```
-
-## 🔧 配置说明
-
-### 环境变量（后端）
-创建 `backend/.env` 文件：
+### Environment Variables (Backend)
+Create `backend/.env`:
 ```env
 PORT=8000
 NODE_ENV=development
 
-# AI服务配置（预留）
+# AI Service Configuration (Reserved)
 # OPENAI_API_KEY=your_key_here
 ```
 
-### 前端API代理
-`frontend/vite.config.js` 中已配置后端代理：
+### Frontend API Proxy
+`frontend/vite.config.js` pre-configured backend proxy:
 ```js
 proxy: {
   '/api': {
@@ -188,23 +161,23 @@ proxy: {
 }
 ```
 
-## 📝 开发计划
+## 🗺 Roadmap
 
-- [ ] 接入真实OpenAI API
-- [ ] 对接抖音开放平台数据同步
-- [ ] 对接小红书开放平台
-- [ ] 对接B站开放平台
-- [ ] 用户登录认证系统
-- [ ] 团队协作功能
-- [ ] 内容定时发布功能
-- [ ] 移动端适配
+- [ ] Integrate with real OpenAI API
+- [ ] Douyin open platform data sync
+- [ ] Xiaohongshu open platform integration
+- [ ] Bilibili open platform integration
+- [ ] User authentication system
+- [ ] Team collaboration features
+- [ ] Scheduled content publishing
+- [ ] Mobile responsive design
 
-## 📄 许可证
+## 📄 License
 
 MIT License
 
 ---
 
-**适合作品集展示的完整项目，功能完善、UI精致、代码规范！**
+**A perfect portfolio project with complete features, polished UI, and well-organized codebase!**
 
-如果这个项目对你有帮助，欢迎给个 ⭐ Star！
+If you find this project helpful, please give it a ⭐ Star!
